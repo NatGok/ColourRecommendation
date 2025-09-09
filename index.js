@@ -45,7 +45,9 @@ document.addEventListener('DOMContentLoaded', function() {
         '#778899': 'Light Slate Gray',
         '#b0c4de': 'Light Steel Blue',
         '#ffffe0': 'Light Yellow',
-        // Add more as needed
+        '#00ff7f': 'Spring Green',
+        '#4682b4': 'Steel Blue',
+        '#d2b48c': 'Tan',
     };
 
     hexInput.addEventListener('input', function() {
