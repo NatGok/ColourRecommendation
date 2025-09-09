@@ -1,4 +1,67 @@
-const hex = "632";
-const strippedHex = hex.replace('#', '');
-const isValid = (strippedHex.length === 3 || strippedHex.length === 6) ? 'Valid Hex Code' : 'Invalid Hex Code';
-console.log(isValid);
+// Validate hex code (3 or 6 digits, with or without #)
+function checkHexValid(hex) {
+    if (!hex) return false;
+    const strippedHex = hex.replace('#', '');
+    return strippedHex.length === 3 || strippedHex.length === 6;
+}
+
+// Ensure DOM is loaded before running code
+document.addEventListener('DOMContentLoaded', function() {
+    const hexInput = document.getElementById('hexdata');
+    const favColour = document.getElementById('favColour');
+    const hexDisplay = document.getElementById('hexDisplay');
+    const colourName = document.getElementById('colourName');
+
+    // Simple color name lookup for common hex codes
+    const hexToName = {
+        '#000000': 'Black',
+        '#ffffff': 'White',
+        '#ff0000': 'Red',
+        '#00ff00': 'Lime',
+        '#0000ff': 'Blue',
+        '#ffff00': 'Yellow',
+        '#00ffff': 'Cyan',
+        '#ff00ff': 'Magenta',
+        '#808080': 'Gray',
+        '#c0c0c0': 'Silver',
+        '#800000': 'Maroon',
+        '#808000': 'Olive',
+        '#008000': 'Green',
+        '#800080': 'Purple',
+        '#008080': 'Teal',
+        '#ffa500': 'Orange',
+        '#a52a2a': 'Brown',
+        '#f5f5dc': 'Beige',
+        '#add8e6': 'Light Blue',
+        '#ffc0cb': 'Pink',
+        '#ffd700': 'Gold',
+        '#90ee90': 'Light Green',
+        '#d3d3d3': 'Light Grey',
+        '#f0e68c': 'Khaki',
+        '#e6e6fa': 'Lavender',
+        '#ffb6c1': 'Light Pink',
+        '#20b2aa': 'Light Sea Green',
+        '#87cefa': 'Light Sky Blue',
+        '#778899': 'Light Slate Gray',
+        '#b0c4de': 'Light Steel Blue',
+        '#ffffe0': 'Light Yellow',
+        // Add more as needed
+    };
+
+    hexInput.addEventListener('input', function() {
+        let hex = hexInput.value.trim().toLowerCase();
+        if (hex && hex[0] !== '#') hex = '#' + hex;
+        if (checkHexValid(hex)) {
+            hexDisplay.textContent = hex;
+            favColour.style.backgroundColor = hex;
+            favColour.style.color = '#fff';
+            // Show color name if known
+            colourName.textContent = hexToName[hex] || 'Not one of the main Colours';
+        } else {
+            hexDisplay.textContent = 'Invalid Hex Code';
+            favColour.style.backgroundColor = '#f1f5f9';
+            favColour.style.color = '#334155';
+            colourName.textContent = '';
+        }
+    });
+});
