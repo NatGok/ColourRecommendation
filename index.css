@@ -1,0 +1,88 @@
+/* Modern, vibrant style for Colour Recommendation landing page */
+body {
+	min-height: 100vh;
+	margin: 2rem;
+	font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+	background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.container {
+	background: #fff;
+	border-radius: 1rem;
+	box-shadow: 0 6px 32px rgba(60, 72, 88, 0.15);
+	padding: 2.5rem 2rem 2rem 2rem;
+	max-width: 300px;
+	width: 100%;
+	text-align: center;
+	transition: box-shadow 0.2s;
+}
+
+.container:hover {
+	box-shadow: 0 12px 48px rgba(60, 72, 88, 0.22);
+}
+
+h1 {
+	color: #4f46e5;
+	margin-bottom: 0.3rem;
+	font-size: 2rem;
+	letter-spacing: .4px;
+}
+
+p {
+	color: #475569;
+	margin-bottom: 1rem;
+	font-size: 1rem;
+}
+
+label {
+	display: block;
+	margin-bottom: 1rem;
+	color: #6366f1;
+	font-weight: 500;
+	text-align: left;
+}
+
+input[type="text"] {
+	width: 100%;
+	padding: 0.25rem 1rem;
+	border: 1.5px solid #c7d2fe;
+	border-radius: 0.3rem;
+	font-size: 1rem;
+	margin-bottom: 1.rem;
+	transition: border 0.5s;
+}
+
+input[type="text"]:focus {
+	border: 1.5px solid #6366f1;
+}
+
+input[type="range"] {
+	width: 100%;
+	margin: 1rem 0 1rem 0;
+	accent-color: #6366f1;
+}
+
+.favColour, .Recommendation {
+	background: #f1f5f9;
+	border-radius: 0.5rem;
+	padding: 0.7rem 0.5rem;
+	margin-bottom: 0.5rem;
+	font-weight: 500;
+	color: #334155;
+	font-size: 1rem;
+	min-height: 2rem;
+	box-shadow: 0 1px 4px rgba(60, 72, 88, 0.07);
+}
+
+@media (max-width: 500px) {
+	.container {
+		padding: 1rem 0.5rem;
+		max-width: 90vw;
+	}
+	h1 {
+		font-size: 1.2rem;
+	}
+}
