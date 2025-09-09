@@ -47,12 +47,13 @@ label {
 
 input[type="text"] {
 	width: 100%;
-	padding: 0.25rem 1rem;
+	padding: 0.7rem 0.5rem;
 	border: 1.5px solid #c7d2fe;
-	border-radius: 0.3rem;
+	border-radius: 0.5rem;
 	font-size: 1rem;
-	margin-bottom: 1.rem;
+	margin-bottom: 1rem;
 	transition: border 0.5s;
+	box-sizing: border-box;
 }
 
 input[type="text"]:focus {
@@ -65,7 +66,7 @@ input[type="range"] {
 	accent-color: #6366f1;
 }
 
-.favColour, .Recommendation {
+.favColour, .Recommendation, .display {
 	background: #f1f5f9;
 	border-radius: 0.5rem;
 	padding: 0.7rem 0.5rem;
@@ -75,6 +76,8 @@ input[type="range"] {
 	font-size: 1rem;
 	min-height: 2rem;
 	box-shadow: 0 1px 4px rgba(60, 72, 88, 0.07);
+	width: 100%;
+	box-sizing: border-box;
 }
 
 @media (max-width: 500px) {
@@ -85,4 +88,9 @@ input[type="range"] {
 	h1 {
 		font-size: 1.2rem;
 	}
+}
+.display {
+	height: 100px;
+	background-color: #c6d5ac;
+	margin-bottom: 25px;
 }
