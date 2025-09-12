@@ -1,0 +1,55 @@
+body {
+  font-family: "Macondo", cursive;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgba(70, 206, 206, 0.432);
+  color: rgb(54, 54, 107);
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+ 
+.title {
+  font-size: 3.5rem;
+  margin-bottom: 25px;
+  color: rgb(35, 35, 107);
+}
+
+label{
+  font-size: 1.8rem;
+  margin: 10px;
+}
+
+p{
+    font-size: 0.8rem;
+    margin: 10px;
+}
+
+i{
+    font-style: italic;
+    font-size: 1rem;
+}
+input {
+  width: 150px;
+  height: 40px;
+  font-size: 1.5rem;
+  text-align: center;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+input[type="text"] {
+  width: 180px;
+}
+
+.box{
+    width: 100%;
+    height: 90px;
+    border-radius: 70%;
+    background-color: rgba(70, 206, 206, 0.432);
+}

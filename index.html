@@ -1,0 +1,28 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Macondo&display=swap" rel="stylesheet">
+    </head>
+      <body>
+     
+        <div class="container">
+            <h1 class="title">Preview your colour <br>lighter or darker</h1>
+
+        <label for="hex">Enter the (Hex) colour reference code*</label>
+        <br>* There is no need to insert the #</P><input type="text" name="hex" id="hexInput" 
+        placeholder="#000000"/>
+        <!-- the label "for" refers the the "name" of the input two lines down -->
+        <label for="percentage" id="sliderText">0%</label>
+        
+        <input type="range" min="0" max="100" value="0"
+            class="slider" id="slider" name="percentage"></input>
+        <p>Input Colour</p>
+        <div id="inputColour" class="box"></div>
+        <p>Recommended Colour</p>
+        <div id="recommendedColour" class="box"></div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
