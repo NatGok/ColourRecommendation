@@ -86,3 +86,17 @@ const convertHexToRGB = (hex) => {
 //test results
 console.log(convertHexToRGB('#0033ff'));
 console.log(convertHexToRGB('ffe')); // {r: 255, g: 255, b: 238 }
+
+//convert RGB to Hex
+const convertRGBToHex = (r, g, b) => {
+  if(//any value in the array meets any of the conditions return null )can set upto 3 conditions
+    [r,g,b].some((val) => val < 0 || val > 255 || typeof val !== 'number' || !Number.isInteger(val))
+  ) return null;
+
+  const toHex = (num) => {
+    const hex = num.toString(16);
+    return hex.length === 1 ? '0' + hex : hex;
+  };
+
+  return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
+};console.log(convertRGBToHex(255,255,255)); // test results
